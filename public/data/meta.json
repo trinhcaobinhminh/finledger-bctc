@@ -1,0 +1,27 @@
+{
+  "appVersion": "1.0.0",
+  "updatedAt": "2026-12-11T07:00:23Z",
+  "updatedAtVn": "11/12/2026 14:00 (GMT+7)",
+  "totalCompanies": 26,
+  "vnCount": 18,
+  "usCount": 8,
+  "sources": [
+    {
+      "name": "Simplize Company API (HOSE)",
+      "url": "https://simplize.vn"
+    },
+    {
+      "name": "VNDirect Finfo Financial Statements v4",
+      "url": "https://www.vndirect.com.vn"
+    },
+    {
+      "name": "SEC EDGAR XBRL CompanyFacts",
+      "url": "https://www.sec.gov/edgar"
+    },
+    {
+      "name": "Yahoo Finance Market Quotes",
+      "url": "https://finance.yahoo.com"
+    }
+  ],
+  "autoUpdateSchedule": "Tự động cập nhật hàng ngày lúc 07:30 GMT+7 qua GitHub Actions"
+}

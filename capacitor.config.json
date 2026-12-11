@@ -1,0 +1,6 @@
+{
+  "appId": "vn.finledger.bctc",
+  "appName": "FinLedger BCTC",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

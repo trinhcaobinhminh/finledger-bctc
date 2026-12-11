@@ -1,0 +1,76 @@
+:root {
+  /* Light Paper (default) — Editorial Financial Journal (FT x Stripe Press) */
+  --bg: #F7F5F0;
+  --surface: #FFFFFF;
+  --surface-muted: #EFECE4;
+  --surface-hover: #F5F2EA;
+  --border: #E2DDD2;
+  --border-strong: #C9C2B3;
+
+  --ink: #131B24;
+  --ink-secondary: #495663;
+  --ink-muted: #76828E;
+
+  --accent: #0F5C44;
+  --accent-hover: #0B4734;
+  --accent-soft: #E6F2EE;
+  --accent-ink: #FFFFFF;
+
+  --positive: #0E6F4E;
+  --positive-soft: #E6F2EE;
+  --negative: #B8332A;
+  --negative-soft: #F9E9E8;
+  --warning: #A86810;
+  --warning-soft: #FAF1E2;
+  --brass: #9A6B26;
+  --brass-soft: #F7F0E3;
+
+  --shadow-sm: 0 1px 2px rgba(19, 27, 36, 0.04);
+  --shadow-md: 0 6px 16px rgba(19, 27, 36, 0.06);
+
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  --header-h: 64px;
+  --bottom-nav-h: 64px;
+  --container-max: 1180px;
+}
+
+[data-theme='dark'] {
+  /* Dark Ledger */
+  --bg: #101418;
+  --surface: #171D23;
+  --surface-muted: #1E262E;
+  --surface-hover: #222B34;
+  --border: #26303A;
+  --border-strong: #374553;
+
+  --ink: #EDF1F5;
+  --ink-secondary: #B0BAC5;
+  --ink-muted: #7F8C99;
+
+  --accent: #36B586;
+  --accent-hover: #46C797;
+  --accent-soft: rgba(54, 181, 134, 0.14);
+  --accent-ink: #0E1418;
+
+  --positive: #36B586;
+  --positive-soft: rgba(54, 181, 134, 0.14);
+  --negative: #E56B63;
+  --negative-soft: rgba(229, 107, 99, 0.14);
+  --warning: #DFAC54;
+  --warning-soft: rgba(223, 172, 84, 0.14);
+  --brass: #DFAC54;
+  --brass-soft: rgba(223, 172, 84, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 8px 20px rgba(0, 0, 0, 0.36);
+}

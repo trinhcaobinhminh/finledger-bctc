@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>FinLedger — Sổ Tay Đọc Báo Cáo Tài Chính &amp; Dữ Liệu Niêm Yết</title>
+    <meta
+      name="description"
+      content="Học đọc Báo cáo Tài chính từ A đến Z cho người mới và tra cứu BCTC 26 doanh nghiệp đầu ngành Việt Nam (HOSE) và Quốc tế (SEC EDGAR), cập nhật tự động hàng ngày."
+    />
+    <meta property="og:title" content="FinLedger — Sổ Tay Đọc BCTC Hàng Ngày" />
+    <meta
+      property="og:description"
+      content="Lộ trình học đọc BCTC từ A-Z, giải phẫu 8 ngành đặc thù, từ điển thuật ngữ, 4 máy tính đầu tư và dữ liệu niêm yết VN &amp; US."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0F5C44" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101418" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="FinLedger" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icons/favicon.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon-180.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('finledger_theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else {
+            document.documentElement.setAttribute('data-theme', 'light');
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
