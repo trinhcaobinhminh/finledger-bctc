@@ -10,9 +10,9 @@
     "industryDetailVi": "Phần mềm và dịch vụ CNTT",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 47900.0,
-    "priceChangePct": 0.31,
-    "marketCap": 90043.5,
+    "price": 47050.0,
+    "priceChangePct": -1.47,
+    "marketCap": 88723.5,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -38,13 +38,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 24.8%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 24.8% và định giá hiện tại (P/E 8.8x, P/B 2.10x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 24.8% và định giá hiện tại (P/E 8.6x, P/B 2.07x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 8.75,
-      "pb": 2.1,
-      "evEbitda": 5.12,
+      "pe": 8.62,
+      "pb": 2.07,
+      "evEbitda": 5.03,
       "roe": 24.8,
       "roa": 13.6,
       "grossMargin": 31.0,
@@ -53,7 +53,7 @@
       "currentRatio": 1.65,
       "eps": 5456.0,
       "bvps": 22736.0,
-      "dividendYield": 4.18,
+      "dividendYield": 4.25,
       "revenueYoY": -20.1,
       "netIncomeYoY": -5.9,
       "cfoToNetIncome": 0.47,
@@ -576,9 +576,9 @@
     "industryDetailVi": "Tài chính ngân hàng",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 47100.0,
-    "priceChangePct": 0.53,
-    "marketCap": 391463.4,
+    "price": 46700.0,
+    "priceChangePct": -0.32,
+    "marketCap": 390210.0,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -603,7 +603,7 @@
       }
     ],
     "ratios": {
-      "pe": 9.4,
+      "pe": 9.37,
       "pb": 1.54,
       "evEbitda": null,
       "roe": 17.5,
@@ -1097,9 +1097,9 @@
     "industryDetailVi": "Tài chính ngân hàng",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 20300.0,
-    "priceChangePct": -0.49,
-    "marketCap": 216838.9,
+    "price": 20200.0,
+    "priceChangePct": -0.98,
+    "marketCap": 214713.0,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -1120,12 +1120,12 @@
       {
         "status": "neutral",
         "title": "Hiệu quả sinh lời ROE đạt 15.9%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 15.9% và định giá hiện tại (P/E 7.6x, P/B 1.16x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 15.9% và định giá hiện tại (P/E 7.5x, P/B 1.15x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
       }
     ],
     "ratios": {
-      "pe": 7.57,
-      "pb": 1.16,
+      "pe": 7.5,
+      "pb": 1.15,
       "evEbitda": null,
       "roe": 15.9,
       "roa": 2.5,
@@ -1135,7 +1135,7 @@
       "currentRatio": null,
       "eps": 2694.0,
       "bvps": 17601.0,
-      "dividendYield": 3.45,
+      "dividendYield": 3.47,
       "revenueYoY": 16.5,
       "netIncomeYoY": 26.1,
       "cfoToNetIncome": null,
@@ -1618,9 +1618,9 @@
     "industryDetailVi": "Tài chính ngân hàng",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 18050.0,
-    "priceChangePct": 0.0,
-    "marketCap": 185348.8,
+    "price": 17750.0,
+    "priceChangePct": -1.66,
+    "marketCap": 182268.2,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -1641,12 +1641,12 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 22.4%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 22.4% và định giá hiện tại (P/E 5.7x, P/B 1.18x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 22.4% và định giá hiện tại (P/E 5.6x, P/B 1.16x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 5.69,
-      "pb": 1.18,
+      "pe": 5.6,
+      "pb": 1.16,
       "evEbitda": null,
       "roe": 22.4,
       "roa": 2.1,
@@ -1656,7 +1656,7 @@
       "currentRatio": null,
       "eps": 3232.0,
       "bvps": 15594.0,
-      "dividendYield": 5.54,
+      "dividendYield": 5.63,
       "revenueYoY": 35.2,
       "netIncomeYoY": 42.3,
       "cfoToNetIncome": null,
@@ -2139,9 +2139,9 @@
     "industryDetailVi": "Tài chính ngân hàng",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 19850.0,
-    "priceChangePct": 1.79,
-    "marketCap": 113186.2,
+    "price": 19800.0,
+    "priceChangePct": 1.54,
+    "marketCap": 114927.6,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -2162,12 +2162,12 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 16.5%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 16.5% và định giá hiện tại (P/E 7.0x, P/B 1.09x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 16.5% và định giá hiện tại (P/E 7.1x, P/B 1.10x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 7.03,
-      "pb": 1.09,
+      "pe": 7.14,
+      "pb": 1.1,
       "evEbitda": null,
       "roe": 16.5,
       "roa": 1.6,
@@ -2177,7 +2177,7 @@
       "currentRatio": null,
       "eps": 2773.0,
       "bvps": 17920.0,
-      "dividendYield": 3.53,
+      "dividendYield": 3.54,
       "revenueYoY": 18.0,
       "netIncomeYoY": 9.8,
       "cfoToNetIncome": null,
@@ -2660,9 +2660,9 @@
     "industryDetailVi": "Kim loại và Khai khoáng",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 20000.0,
-    "priceChangePct": 0.5,
-    "marketCap": 168015.0,
+    "price": 19800.0,
+    "priceChangePct": -0.5,
+    "marketCap": 167170.7,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -2688,13 +2688,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 19.9%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 19.9% và định giá hiện tại (P/E 6.1x, P/B 1.13x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 19.9% và định giá hiện tại (P/E 6.1x, P/B 1.12x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 6.12,
-      "pb": 1.13,
-      "evEbitda": 4.63,
+      "pe": 6.09,
+      "pb": 1.12,
+      "evEbitda": 4.61,
       "roe": 19.9,
       "roa": 10.4,
       "grossMargin": 19.2,
@@ -2703,7 +2703,7 @@
       "currentRatio": 1.11,
       "eps": 3251.0,
       "bvps": 17624.0,
-      "dividendYield": 2.5,
+      "dividendYield": 2.53,
       "revenueYoY": 70.9,
       "netIncomeYoY": 106.0,
       "cfoToNetIncome": 1.07,
@@ -3226,9 +3226,9 @@
     "industryDetailVi": "Hóa chất",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 34650.0,
-    "priceChangePct": -1.84,
-    "marketCap": 13406.2,
+    "price": 34500.0,
+    "priceChangePct": -2.27,
+    "marketCap": 13102.4,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -3254,13 +3254,13 @@
       {
         "status": "neutral",
         "title": "Hiệu quả sinh lời ROE đạt 13.7%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 13.7% và định giá hiện tại (P/E 7.1x, P/B 1.03x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 13.7% và định giá hiện tại (P/E 6.9x, P/B 1.00x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
       }
     ],
     "ratios": {
-      "pe": 7.1,
-      "pb": 1.03,
-      "evEbitda": 1.89,
+      "pe": 6.94,
+      "pb": 1.0,
+      "evEbitda": 1.78,
       "roe": 13.7,
       "roa": 11.3,
       "grossMargin": 20.5,
@@ -3269,7 +3269,7 @@
       "currentRatio": 4.34,
       "eps": 4974.0,
       "bvps": 34425.0,
-      "dividendYield": 31.75,
+      "dividendYield": 31.88,
       "revenueYoY": -12.3,
       "netIncomeYoY": -37.0,
       "cfoToNetIncome": 0.68,
@@ -3792,9 +3792,9 @@
     "industryDetailVi": "Thực phẩm và thuốc lá",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 52900.0,
-    "priceChangePct": 2.12,
-    "marketCap": 108259.7,
+    "price": 52000.0,
+    "priceChangePct": 0.39,
+    "marketCap": 108677.7,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -3820,13 +3820,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 30.0%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 30.0% và định giá hiện tại (P/E 9.5x, P/B 3.14x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 30.0% và định giá hiện tại (P/E 9.5x, P/B 3.15x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 9.5,
-      "pb": 3.14,
-      "evEbitda": 5.35,
+      "pe": 9.53,
+      "pb": 3.15,
+      "evEbitda": 5.37,
       "roe": 30.0,
       "roa": 20.1,
       "grossMargin": 41.4,
@@ -3835,7 +3835,7 @@
       "currentRatio": 2.11,
       "eps": 5455.0,
       "bvps": 16494.0,
-      "dividendYield": 11.06,
+      "dividendYield": 11.25,
       "revenueYoY": 8.9,
       "netIncomeYoY": 18.0,
       "cfoToNetIncome": 0.83,
@@ -4358,9 +4358,9 @@
     "industryDetailVi": "Thực phẩm và thuốc lá",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 65900.0,
-    "priceChangePct": -0.15,
-    "marketCap": 96384.7,
+    "price": 65500.0,
+    "priceChangePct": -0.76,
+    "marketCap": 95654.5,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -4386,13 +4386,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 26.1%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 26.1% và định giá hiện tại (P/E 10.1x, P/B 2.20x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 26.1% và định giá hiện tại (P/E 10.1x, P/B 2.19x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 10.13,
-      "pb": 2.2,
-      "evEbitda": 6.17,
+      "pe": 10.05,
+      "pb": 2.19,
+      "evEbitda": 6.13,
       "roe": 26.1,
       "roa": 9.3,
       "grossMargin": 28.2,
@@ -4924,9 +4924,9 @@
     "industryDetailVi": "Bán lẻ chuyên dụng",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 69500.0,
-    "priceChangePct": -0.14,
-    "marketCap": 102708.3,
+    "price": 69300.0,
+    "priceChangePct": -0.43,
+    "marketCap": 102265.6,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -4952,13 +4952,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 27.8%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 27.8% và định giá hiện tại (P/E 9.2x, P/B 2.18x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 27.8% và định giá hiện tại (P/E 9.2x, P/B 2.17x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 9.19,
-      "pb": 2.18,
-      "evEbitda": 4.08,
+      "pe": 9.15,
+      "pb": 2.17,
+      "evEbitda": 4.06,
       "roe": 27.8,
       "roa": 12.5,
       "grossMargin": 21.7,
@@ -4967,7 +4967,7 @@
       "currentRatio": 1.83,
       "eps": 7576.0,
       "bvps": 31995.0,
-      "dividendYield": 2.88,
+      "dividendYield": 2.89,
       "revenueYoY": 32.0,
       "netIncomeYoY": 97.4,
       "cfoToNetIncome": 0.21,
@@ -5490,9 +5490,9 @@
     "industryDetailVi": "Bán lẻ chuyên dụng",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 14200.0,
-    "priceChangePct": -4.05,
-    "marketCap": 7573.5,
+    "price": 14300.0,
+    "priceChangePct": -3.38,
+    "marketCap": 7317.6,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -5518,13 +5518,13 @@
       {
         "status": "neutral",
         "title": "Hiệu quả sinh lời ROE đạt 13.4%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 13.4% và định giá hiện tại (P/E 4.5x, P/B 0.57x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 13.4% và định giá hiện tại (P/E 4.3x, P/B 0.56x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
       }
     ],
     "ratios": {
-      "pe": 4.48,
-      "pb": 0.57,
-      "evEbitda": 4.49,
+      "pe": 4.33,
+      "pb": 0.56,
+      "evEbitda": 4.38,
       "roe": 13.4,
       "roa": 9.1,
       "grossMargin": 8.7,
@@ -5533,7 +5533,7 @@
       "currentRatio": 2.63,
       "eps": 3302.0,
       "bvps": 25761.0,
-      "dividendYield": 7.04,
+      "dividendYield": 6.99,
       "revenueYoY": -14.0,
       "netIncomeYoY": -152.0,
       "cfoToNetIncome": -1.53,
@@ -6056,9 +6056,9 @@
     "industryDetailVi": "Quản lý và phát triển bất động sản",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 55800.0,
-    "priceChangePct": 0.18,
-    "marketCap": 457565.7,
+    "price": 55400.0,
+    "priceChangePct": -0.54,
+    "marketCap": 455101.2,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -6084,13 +6084,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 38.0%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 38.0% và định giá hiện tại (P/E 4.6x, P/B 1.60x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 38.0% và định giá hiện tại (P/E 4.6x, P/B 1.59x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 4.63,
-      "pb": 1.6,
-      "evEbitda": 4.49,
+      "pe": 4.6,
+      "pb": 1.59,
+      "evEbitda": 4.47,
       "roe": 38.0,
       "roa": 9.8,
       "grossMargin": 60.3,
@@ -6099,7 +6099,7 @@
       "currentRatio": 1.26,
       "eps": 12039.0,
       "bvps": 34906.0,
-      "dividendYield": 10.75,
+      "dividendYield": 10.83,
       "revenueYoY": 419.9,
       "netIncomeYoY": 419.0,
       "cfoToNetIncome": 1.74,
@@ -6627,9 +6627,9 @@
     "industryDetailVi": "Quản lý và phát triển bất động sản",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 18850.0,
-    "priceChangePct": -0.79,
-    "marketCap": 9216.9,
+    "price": 18600.0,
+    "priceChangePct": -2.11,
+    "marketCap": 9022.8,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -6655,13 +6655,13 @@
       {
         "status": "warn",
         "title": "Hiệu quả sinh lời ROE đạt 4.6%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 4.6% và định giá hiện tại (P/E 19.4x, P/B 0.73x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 4.6% và định giá hiện tại (P/E 19.0x, P/B 0.71x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
       }
     ],
     "ratios": {
-      "pe": 19.37,
-      "pb": 0.73,
-      "evEbitda": 7.05,
+      "pe": 18.96,
+      "pb": 0.71,
+      "evEbitda": 6.89,
       "roe": 4.6,
       "roa": 2.5,
       "grossMargin": 46.1,
@@ -6670,7 +6670,7 @@
       "currentRatio": 2.55,
       "eps": 981.0,
       "bvps": 26182.0,
-      "dividendYield": 3.98,
+      "dividendYield": 4.03,
       "revenueYoY": -82.5,
       "netIncomeYoY": -97.7,
       "cfoToNetIncome": -1.57,
@@ -7198,9 +7198,9 @@
     "industryDetailVi": "Chứng khoán và Ngân hàng đầu tư",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 18400.0,
-    "priceChangePct": 0.27,
-    "marketCap": 55059.2,
+    "price": 18100.0,
+    "priceChangePct": -1.36,
+    "marketCap": 54309.1,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -7226,12 +7226,12 @@
       {
         "status": "neutral",
         "title": "Hiệu quả sinh lời ROE đạt 12.6%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 12.6% và định giá hiện tại (P/E 12.4x, P/B 1.41x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 12.6% và định giá hiện tại (P/E 12.2x, P/B 1.39x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
       }
     ],
     "ratios": {
-      "pe": 12.37,
-      "pb": 1.41,
+      "pe": 12.2,
+      "pb": 1.39,
       "evEbitda": null,
       "roe": 12.6,
       "roa": 4.6,
@@ -7241,7 +7241,7 @@
       "currentRatio": null,
       "eps": 1484.0,
       "bvps": 13038.0,
-      "dividendYield": 5.43,
+      "dividendYield": 5.52,
       "revenueYoY": -24.2,
       "netIncomeYoY": -23.8,
       "cfoToNetIncome": 3.09,
@@ -7709,9 +7709,9 @@
     "industryDetailVi": "Chứng khoán và Ngân hàng đầu tư",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 17450.0,
-    "priceChangePct": 0.0,
-    "marketCap": 20106.4,
+    "price": 17100.0,
+    "priceChangePct": -2.01,
+    "marketCap": 19703.2,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -7737,12 +7737,12 @@
       {
         "status": "neutral",
         "title": "Hiệu quả sinh lời ROE đạt 9.5%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 9.5% và định giá hiện tại (P/E 14.3x, P/B 1.19x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 9.5% và định giá hiện tại (P/E 14.1x, P/B 1.16x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
       }
     ],
     "ratios": {
-      "pe": 14.34,
-      "pb": 1.19,
+      "pe": 14.06,
+      "pb": 1.16,
       "evEbitda": null,
       "roe": 9.5,
       "roa": 4.0,
@@ -7752,7 +7752,7 @@
       "currentRatio": null,
       "eps": 1216.0,
       "bvps": 14709.0,
-      "dividendYield": 4.3,
+      "dividendYield": 4.39,
       "revenueYoY": -9.6,
       "netIncomeYoY": -12.6,
       "cfoToNetIncome": -6.95,
@@ -8220,9 +8220,9 @@
     "industryDetailVi": "Dầu và Khí đốt",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 71800.0,
-    "priceChangePct": 2.13,
-    "marketCap": 169630.4,
+    "price": 70500.0,
+    "priceChangePct": 0.28,
+    "marketCap": 170113.0,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -8252,9 +8252,9 @@
       }
     ],
     "ratios": {
-      "pe": 11.51,
+      "pe": 11.54,
       "pb": 2.32,
-      "evEbitda": 5.79,
+      "evEbitda": 5.82,
       "roe": 21.3,
       "roa": 15.1,
       "grossMargin": 15.7,
@@ -8263,7 +8263,7 @@
       "currentRatio": 3.37,
       "eps": 6110.0,
       "bvps": 30340.0,
-      "dividendYield": 3.48,
+      "dividendYield": 3.55,
       "revenueYoY": 11.3,
       "netIncomeYoY": 74.9,
       "cfoToNetIncome": 0.84,
@@ -8786,9 +8786,9 @@
     "industryDetailVi": "Tiện ích điện và sản xuất điện",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 45350.0,
-    "priceChangePct": 0.0,
-    "marketCap": 28271.1,
+    "price": 44600.0,
+    "priceChangePct": -1.65,
+    "marketCap": 27803.6,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -8814,13 +8814,13 @@
       {
         "status": "neutral",
         "title": "Hiệu quả sinh lời ROE đạt 13.5%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 13.5% và định giá hiện tại (P/E 10.3x, P/B 1.25x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 13.5% và định giá hiện tại (P/E 10.1x, P/B 1.23x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
       }
     ],
     "ratios": {
-      "pe": 10.27,
-      "pb": 1.25,
-      "evEbitda": 5.23,
+      "pe": 10.1,
+      "pb": 1.23,
+      "evEbitda": 5.16,
       "roe": 13.5,
       "roa": 8.3,
       "grossMargin": 33.3,
@@ -8829,7 +8829,7 @@
       "currentRatio": 2.08,
       "eps": 4417.0,
       "bvps": 36148.0,
-      "dividendYield": 2.21,
+      "dividendYield": 2.24,
       "revenueYoY": 28.1,
       "netIncomeYoY": 12.3,
       "cfoToNetIncome": 1.26,
@@ -9352,9 +9352,9 @@
     "industryDetailVi": "Cơ sở hạ tầng giao thông vận tải",
     "currency": "VND",
     "statementUnit": "tỷ VND",
-    "price": 49350.0,
-    "priceChangePct": -0.6,
-    "marketCap": 32239.6,
+    "price": 48800.0,
+    "priceChangePct": -1.71,
+    "marketCap": 31687.7,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -9380,13 +9380,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 21.4%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 21.4% và định giá hiện tại (P/E 12.0x, P/B 2.27x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 21.4% và định giá hiện tại (P/E 11.8x, P/B 2.23x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 11.97,
-      "pb": 2.27,
-      "evEbitda": 6.69,
+      "pe": 11.76,
+      "pb": 2.23,
+      "evEbitda": 6.57,
       "roe": 21.4,
       "roa": 15.7,
       "grossMargin": 31.8,
@@ -9395,7 +9395,7 @@
       "currentRatio": 2.38,
       "eps": 4150.0,
       "bvps": 21858.0,
-      "dividendYield": 4.46,
+      "dividendYield": 4.51,
       "revenueYoY": 41.6,
       "netIncomeYoY": 35.6,
       "cfoToNetIncome": 0.63,
@@ -9918,9 +9918,9 @@
     "industryDetailVi": "Phần cứng tiêu dùng, Hệ điều hành & Dịch vụ số",
     "currency": "USD",
     "statementUnit": "triệu USD",
-    "price": 328.73,
-    "priceChangePct": 0.66,
-    "marketCap": 4777164.2,
+    "price": 337.76,
+    "priceChangePct": 2.75,
+    "marketCap": 4908389.8,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-26",
     "reportType": "QUARTER",
@@ -9946,13 +9946,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 142.3%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 142.3% và định giá hiện tại (P/E 36.1x, P/B 42.62x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 142.3% và định giá hiện tại (P/E 37.1x, P/B 43.79x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 36.14,
-      "pb": 42.62,
-      "evEbitda": 27.98,
+      "pe": 37.14,
+      "pb": 43.79,
+      "evEbitda": 28.75,
       "roe": 142.3,
       "roa": 34.6,
       "grossMargin": 47.9,
@@ -9961,7 +9961,7 @@
       "currentRatio": 1.02,
       "eps": 8.98,
       "bvps": 7.71,
-      "dividendYield": 0.33,
+      "dividendYield": 0.32,
       "revenueYoY": 11.7,
       "netIncomeYoY": 11.8,
       "cfoToNetIncome": 1.1,
@@ -10354,9 +10354,9 @@
     "industryDetailVi": "Phần mềm doanh nghiệp, Điện toán đám mây & AI",
     "currency": "USD",
     "statementUnit": "triệu USD",
-    "price": 439.2,
-    "priceChangePct": 4.0,
-    "marketCap": 3261584.6,
+    "price": 452.15,
+    "priceChangePct": 2.95,
+    "marketCap": 3357753.9,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -10382,12 +10382,12 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 34.2%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 34.2% và định giá hiện tại (P/E 22.9x, P/B 6.93x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 34.2% và định giá hiện tại (P/E 23.5x, P/B 7.14x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 22.87,
-      "pb": 6.93,
+      "pe": 23.54,
+      "pb": 7.14,
       "evEbitda": null,
       "roe": 34.2,
       "roa": 20.1,
@@ -10397,7 +10397,7 @@
       "currentRatio": 1.22,
       "eps": 19.16,
       "bvps": 63.36,
-      "dividendYield": 0.83,
+      "dividendYield": 0.81,
       "revenueYoY": 18.8,
       "netIncomeYoY": 32.0,
       "cfoToNetIncome": 1.37,
@@ -10775,9 +10775,9 @@
     "industryDetailVi": "Bán dẫn thiết kế (Fabless), GPU & Hạ tầng AI",
     "currency": "USD",
     "statementUnit": "triệu USD",
-    "price": 137.77,
-    "priceChangePct": 11.75,
-    "marketCap": 3306480.0,
+    "price": 141.22,
+    "priceChangePct": 2.5,
+    "marketCap": 3389280.0,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-10-25",
     "reportType": "QUARTER",
@@ -10803,13 +10803,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 117.4%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 117.4% và định giá hiện tại (P/E 14.6x, P/B 12.40x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 117.4% và định giá hiện tại (P/E 15.0x, P/B 12.71x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 14.61,
-      "pb": 12.4,
-      "evEbitda": 13.6,
+      "pe": 14.98,
+      "pb": 12.71,
+      "evEbitda": 13.95,
       "roe": 117.4,
       "roa": 84.8,
       "grossMargin": 74.8,
@@ -10818,7 +10818,7 @@
       "currentRatio": 4.08,
       "eps": 9.35,
       "bvps": 11.11,
-      "dividendYield": 0.38,
+      "dividendYield": 0.37,
       "revenueYoY": 103.2,
       "netIncomeYoY": 104.6,
       "cfoToNetIncome": 0.7,
@@ -11211,9 +11211,9 @@
     "industryDetailVi": "Quảng cáo số, Tìm kiếm, Video & Điện toán đám mây",
     "currency": "USD",
     "statementUnit": "triệu USD",
-    "price": 279.92,
-    "priceChangePct": 5.23,
-    "marketCap": 3441336.5,
+    "price": 282.49,
+    "priceChangePct": 0.92,
+    "marketCap": 3472932.1,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -11239,12 +11239,12 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 44.3%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 44.3% và định giá hiện tại (P/E 14.6x, P/B 5.08x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 44.3% và định giá hiện tại (P/E 14.7x, P/B 5.13x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 14.6,
-      "pb": 5.08,
+      "pe": 14.73,
+      "pb": 5.13,
       "evEbitda": null,
       "roe": 44.3,
       "roa": 30.6,
@@ -11632,9 +11632,9 @@
     "industryDetailVi": "Bán lẻ trực tuyến, Logistics & Điện toán đám mây AWS",
     "currency": "USD",
     "statementUnit": "triệu USD",
-    "price": 259.43,
-    "priceChangePct": 3.65,
-    "marketCap": 2805252.5,
+    "price": 264.38,
+    "priceChangePct": 1.91,
+    "marketCap": 2858777.5,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -11660,13 +11660,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 27.4%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 27.4% và định giá hiện tại (P/E 20.8x, P/B 4.57x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 27.4% và định giá hiện tại (P/E 21.2x, P/B 4.66x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 20.81,
-      "pb": 4.57,
-      "evEbitda": 15.63,
+      "pe": 21.21,
+      "pb": 4.66,
+      "evEbitda": 15.92,
       "roe": 27.4,
       "roa": 13.7,
       "grossMargin": 53.2,
@@ -12068,9 +12068,9 @@
     "industryDetailVi": "Mạng xã hội & Quảng cáo kỹ thuật số",
     "currency": "USD",
     "statementUnit": "triệu USD",
-    "price": 703.8,
-    "priceChangePct": 3.82,
-    "marketCap": 1796097.6,
+    "price": 712.46,
+    "priceChangePct": 1.23,
+    "marketCap": 1818197.9,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -12096,13 +12096,13 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 32.3%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 32.3% và định giá hiện tại (P/E 23.9x, P/B 6.59x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 32.3% và định giá hiện tại (P/E 24.2x, P/B 6.68x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 23.87,
-      "pb": 6.59,
-      "evEbitda": 17.23,
+      "pe": 24.16,
+      "pb": 6.68,
+      "evEbitda": 17.44,
       "roe": 32.3,
       "roa": 19.2,
       "grossMargin": 79.3,
@@ -12489,9 +12489,9 @@
     "industryDetailVi": "Ngân hàng bán lẻ, Ngân hàng đầu tư & Quản lý tài sản",
     "currency": "USD",
     "statementUnit": "triệu USD",
-    "price": 300.9,
-    "priceChangePct": 3.04,
-    "marketCap": 799072.9,
+    "price": 304.23,
+    "priceChangePct": 1.11,
+    "marketCap": 807916.1,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -12512,12 +12512,12 @@
       {
         "status": "good",
         "title": "Hiệu quả sinh lời ROE đạt 18.0%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 18.0% và định giá hiện tại (P/E 12.1x, P/B 2.15x); mức sinh lời hấp dẫn vượt chi phí vốn."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 18.0% và định giá hiện tại (P/E 12.2x, P/B 2.17x); mức sinh lời hấp dẫn vượt chi phí vốn."
       }
     ],
     "ratios": {
-      "pe": 12.11,
-      "pb": 2.15,
+      "pe": 12.25,
+      "pb": 2.17,
       "evEbitda": null,
       "roe": 18.0,
       "roa": 1.4,
@@ -12527,7 +12527,7 @@
       "currentRatio": null,
       "eps": 24.59,
       "bvps": 140.22,
-      "dividendYield": 2.18,
+      "dividendYield": 2.16,
       "revenueYoY": 8.1,
       "netIncomeYoY": 6.3,
       "cfoToNetIncome": null,
@@ -12890,9 +12890,9 @@
     "industryDetailVi": "Bảo hiểm/Tái bảo hiểm, Đường sắt, Năng lượng & Đầu tư",
     "currency": "USD",
     "statementUnit": "triệu USD",
-    "price": 566.62,
-    "priceChangePct": 1.51,
-    "marketCap": 1203795.3,
+    "price": 576.17,
+    "priceChangePct": 1.69,
+    "marketCap": 1224084.5,
     "latestPeriod": "Q3/2026",
     "latestFiscalDate": "2026-09-30",
     "reportType": "QUARTER",
@@ -12918,12 +12918,12 @@
       {
         "status": "neutral",
         "title": "Hiệu quả sinh lời ROE đạt 10.6%",
-        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 10.6% và định giá hiện tại (P/E 15.6x, P/B 1.58x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
+        "detail": "Hiệu suất sinh lời trên vốn chủ sở hữu (ROE 4 quý) đạt 10.6% và định giá hiện tại (P/E 15.9x, P/B 1.61x); cần theo dõi cải thiện biên lợi nhuận và vòng quay tài sản."
       }
     ],
     "ratios": {
-      "pe": 15.62,
-      "pb": 1.58,
+      "pe": 15.88,
+      "pb": 1.61,
       "evEbitda": null,
       "roe": 10.6,
       "roa": 6.1,
